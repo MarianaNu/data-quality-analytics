@@ -1,0 +1,8 @@
+id,flag_binario,status_base1,status_base2
+1,1,ativo,ativo
+2,,ativo,inativo
+3,0,bloqueado,bloqueado
+4,,ativo,ativo
+5,1,ativo,
+6,0,,ativo
+7,,bloqueado,ativo
